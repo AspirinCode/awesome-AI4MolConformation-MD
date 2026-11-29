@@ -2077,6 +2077,9 @@ Anstine DM, Zhao Q, Zubatiuk R, Zhang S, Singla V, Nikitin F, et al.
 
 ### Free Energy Perturbation
 
+* [RustFEP](https://github.com/pritampanda15/RustFEP) - An ultra-fast Rust alchemical free-energy (FEP) engine, diagnostic suite, and closed-loop adaptive controller for GROMACS, OpenMM, and AMBER.
+
+
 
 
 
