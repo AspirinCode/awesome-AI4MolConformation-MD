@@ -2322,6 +2322,9 @@ Pham, T.D., Tanikanti, A. & Keçeli, M.
 
 
 
+
+
+
 * **GenerativeQC: A Generative, GPU-Accelerated Quantum Chemistry Program** [2026]  
 Shengrui Xu, Longhan Shen, Wenxi Zhai, Tong Zhu, Jinzhe Zeng.  
 [arXiv:2611.24744(2026)](https://doi.org/10.48550/arXiv.2611.24744) | [Code](https://github.com/jinzhezenggroup)  
@@ -3720,6 +3723,10 @@ Xu, Minkai, Wujie Wang, Shitong Luo, Chence Shi, Yoshua Bengio, Rafael Gomez-Bom
 
 
 
+* **Nonadditive Conformational Effects of tRNA Core Modifications** [2026]  
+Teddy E. Amissah, Lev Levintov, Harish Vashisth.  
+[J. Chem. Inf. Model.(2026)](https://doi.org/10.1021/acs.jcim.6c02045) | [Zenodo](https://doi.org/10.5281/zenodo.22164985)  
+
 * **REVEAL: RNA Ensemble Validation and Exploration with AI-guided Landscapes** [2026]  
 Soumendranath Bhakat, Shray Vats.  
 [bioRxiv (2026)](https://doi.org/10.64898/2026.11.10.765771) | [Code](https://github.com/sbhakat/REVEAL)  
@@ -3825,9 +3832,25 @@ Grambow, Colin A., Hayley Weir, Nathaniel Diamant, Alex Tseng, Tommaso Biancalan
 
 
 
+
+
+
+
+
+
+
+
+* **CS-SelectFold: Chemical-Shift-Guided Selection of Protein Hidden Conformations from a Generative Protein Structure Model** [2026]  
+Wanjia Tang, Qianqian Wang, Xiongjie Xiao, Xu Zhang, Bin Jiang, Maili Liu.   
+[J. Chem. Inf. Model.(2026)](https://doi.org/10.1021/acs.jcim.6c02266)  
+
 * **Integrating hydrogen-exchange experiments with conformational ensembles** [2026]  
 Julian O. Streit, Daniele Peterle, Giulio Tesei, Michele Invernizzi, Sandro Bottaro, Thea K. Schulze, Patrick Kunz, Kamil Tamiola, Kresten Lindorff-Larsen.   
-[bioRxiv(2025)](https://doi.org/10.64898/2026.11.23.768707)  
+[bioRxiv(2026)](https://doi.org/10.64898/2026.11.23.768707)  
+
+* **Integrating hydrogen-exchange experiments with conformational ensembles** [2026]  
+Julian O. Streit, Daniele Peterle, Giulio Tesei, Michele Invernizzi, Sandro Bottaro, Thea K. Schulze, Patrick Kunz, Kamil Tamiola, Kresten Lindorff-Larsen.   
+[bioRxiv(2026)](https://doi.org/10.64898/2026.11.23.768707)  
 
 * **Generation of protein conformations using a simple inverted transformer** [2026]  
 Luigi Leonardo Palese.   
