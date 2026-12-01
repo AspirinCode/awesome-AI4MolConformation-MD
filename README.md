@@ -778,7 +778,9 @@ https://github.com/ipudu/awesome-molecular-dynamics
 
 
 
-
+* **Guiding protein formulation development with transfer free energy-enhanced coarse-grained molecular dynamics** [2026]  
+Brandstetter, D., Svilenov, H. L., Menzen, T., & Arsiccio, A.  
+[Journal of Pharmaceutical Sciences(2026)](https://doi.org/10.1016/j.xphs.2026.104624)  
 
 * **Rapid Assessment of Protein Self-Association Using Coarse-Grained Molecular Dynamics in Implicit Solvent** [2026]  
 Andrea Arsiccio, Tim Menzen.  
@@ -887,6 +889,11 @@ Kevin V. Bigting, Shubhadeep Nag, Yaxin An.
 
 
 
+
+
+* **Scaling charge-aware machine learning molecular dynamics through memory-bounded GPU streaming** [2026]  
+Xiaoyun Yu, Yicheng Chen, Peichen Zhong.  
+[arXiv:2611.37665(2026)](https://doi.org/10.48550/arXiv.2611.37665) | [code](https://github.com/AM3GroupHub/ERStream)  
 
 * **ChatAtom: A Multi-Agent LLM System for Molecular Dynamics Simulation and Visualization** [2026]  
 Trupti Mohanty, Ming Du, Mitchell A. Wood, Brad L. Boyce, Remi Dingreville, Mathew J. Cherukara.  
