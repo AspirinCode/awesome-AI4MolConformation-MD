@@ -2777,7 +2777,9 @@ Do, Hung N., Jinan Wang, Apurba Bhattarai, and Yinglong Miao.
 
 
 
-
+* **AFsample3 generates and selects multiple conformational states with AlphaFold3** [2026]  
+Kalakoti, Y., Korsunsky, A. & Wallner, B.  
+[Commun Biol (2026)](https://doi.org/10.1038/s42003-026-11284-8) | [Code](https://wallnerlab.org/afsample3) | [Zenodo](https://doi.org/10.5281/zenodo.22669616)  
 
 * **Simulations of Protein Structure and Dynamics Beyond AlphaFold: From Structure to Function** [2026]  
 B. Singh, G. Alvarez, J. Gaza, E. Rioual, Y. Sugita, and A. Perez.  
