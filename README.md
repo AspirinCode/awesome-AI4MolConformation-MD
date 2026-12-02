@@ -659,7 +659,7 @@ Barnett, Simon, and John D. Chodera.
 * [AI<sup>2</sup>BMD](https://github.com/microsoft/AI2BMD) - AI-powered ab initio biomolecular dynamics simulation.  
 * [NeuralMD](https://github.com/chao1224/NeuralMD) - A Multi-Grained Symmetric Differential Equation Model for Learning Protein-Ligand Binding Dynamics.  
 * [TorchSim](https://github.com/Radical-AI/torch-sim) - A next-generation open-source atomistic simulation engine for the MLIP era.  
-
+* [DFTB+](https://github.com/dftbplus/dftbplus) - A software package for carrying out fast quantum mechanical atomistic calculations based on the Density Functional Tight Binding method.  
 
 
 
