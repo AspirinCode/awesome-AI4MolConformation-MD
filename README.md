@@ -778,6 +778,13 @@ https://github.com/ipudu/awesome-molecular-dynamics
 
 
 
+
+
+
+* **Towards Atomistic Fidelity in Martini 3: A High-Resolution Protein Model** [2026]  
+Luís Borges-Araújo, Ilias Patmanidis, Valentina Corradi, Kasper B. Pedersen, Thaísa J. Uzan, Hanif M. Khan, Hafez Razmazma, Amita Rani Sahoo, Marc Gueroult, Thilo Duve, Luis F. Cofas-Vargas, F. Emil Thomasen, Fran Bačić Toplek, Christopher Brasnett, Satyajit Mayor, Melanie König, Tugba N. Ozturk, Fabian Grünewald, Solomon Aryee, Kai S. Stroh, Peter C. Kroon, Ana Borges-Araújo, Ayan Majumder, Sangram Prusty, Khaled Mehy-Dine, Sebastian Jimenez-Millan, Alex Peralvarez-Marin, Tatiana I. Morozova, Fabio Lolicato, Alexandre S. de Araujo, Matthieu Chavent, Marco Cecchini, Ivan R. Sasselli, Helgi I. Ingólfsson, Manuel N. Melo, John E. Straub, Matthias Buck, Sebastian Thallmair, Adolfo B. Poma, Phillip J. Stansfeld, Kresten Lindorff-Larsen, Siewert J. Marrink, D. Peter Tieleman, Paulo C. T. Souza.  
+[bioRxiv(2026)](https://doi.org/10.64898/2026.11.24.766588) | [code](https://github.com/Martini-Force-Field-Initiative/HighResolutionM3ProteinModel)  
+
 * **Guiding protein formulation development with transfer free energy-enhanced coarse-grained molecular dynamics** [2026]  
 Brandstetter, D., Svilenov, H. L., Menzen, T., & Arsiccio, A.  
 [Journal of Pharmaceutical Sciences(2026)](https://doi.org/10.1016/j.xphs.2026.104624)  
