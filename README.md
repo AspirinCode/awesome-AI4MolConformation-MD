@@ -2397,7 +2397,9 @@ Wieners, L., Garcia, M.E.
 
 
 
-
+* **Highly accurate first-principles models of molecular interactions** [2026]  
+Alexander G. Donchev, Elizabeth Decolvenaere, Michael Bergdorf, Xinyi Guo, Rian C. Kormos, Ka-Hei Law, Amrut Nadgir, Andrei Osipov, Andrew G. Taube, John L. Klepeis, Michael P. Eastwood, David E. Shaw.  
+[arXiv:2611.41399(2026)](https://doi.org/10.48550/arXiv.2611.41399)  
 
 * **Ab initio simulation of excited-state potential energy surfaces with transferable deep quantum Monte Carlo** [2026]  
 Schätzle, Z., Szabó, P.B., Cuzzocrea, A. et al.  
@@ -2581,6 +2583,11 @@ KYuan, E.CY., Kumar, A., Guan, X. et al.
 
 
 
+
+
+* **Highly accurate first-principles models of molecular interactions** [2026]  
+Alexander G. Donchev, Elizabeth Decolvenaere, Michael Bergdorf, Xinyi Guo, Rian C. Kormos, Ka-Hei Law, Amrut Nadgir, Andrei Osipov, Andrew G. Taube, John L. Klepeis, Michael P. Eastwood, David E. Shaw.  
+[arXiv:2611.41399(2026)](https://doi.org/10.48550/arXiv.2611.41399)  
 
 * **A general-purpose electron density model for molecular chemistry** [2026]  
 Artem Tsypin, Vladimir Deshchenya, Kuzma Khrabrov, Denis Potapov, Maxim Radchenko, Artur Kadurin, Michael G. Medvedev.  
