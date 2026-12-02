@@ -3854,7 +3854,9 @@ Grambow, Colin A., Hayley Weir, Nathaniel Diamant, Alex Tseng, Tommaso Biancalan
 
 
 
-
+* **ProtScape: A molecular structure and energy-aware representation for protein conformation generation** [2026]  
+Siddharth Viswanath, Xingzhi Sun, Lucas Lee, Danqi Liao, Hiren Madhu, David R. Johnson, João Felipe Rocha, Egbert Castro, Jackson D. Grady, Michael Perlmutter, Dhananjay Bhaskar, Smita Krishnaswamy.   
+[arXiv:2410.20317(2026)](https://doi.org/10.48550/arXiv.2410.20317)  
 
 * **CS-SelectFold: Chemical-Shift-Guided Selection of Protein Hidden Conformations from a Generative Protein Structure Model** [2026]  
 Wanjia Tang, Qianqian Wang, Xiongjie Xiao, Xu Zhang, Bin Jiang, Maili Liu.   
