@@ -1153,7 +1153,9 @@ Wang, Han, Linfeng Zhang, Jiequn Han, and E. Weinan.
 
 
 
-
+* **Equivariant Interatomic Potentials without Tensor Products** [2026]  
+Thiago Reschützegger, Sarp Aykent, Gabriel Jacob Perin, Bruno Henrique Nunes, Flaviu Cipcigan, Rodrigo Neumann Barros Ferreira, Mathias Steiner, Fabian L. Thiemann.  
+  [J. Chem. Theory Comput.(2026)](https://doi.org/10.1021/acs.jctc.6c00712)  
 
 * **Computing hydration free energies and crystalline solubility of drug-like molecules with MACE** [2026]  
 J. Harry Moore, Paul Mortenson, Davide Branduardi, Pavel Buslaev, Javier Antorán, Laurence Midgley, Nicholas J. Browning, Gábor Csányi.  
