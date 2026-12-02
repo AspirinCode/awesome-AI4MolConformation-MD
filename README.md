@@ -3231,6 +3231,12 @@ Schwing, Gregory, Luigi L. Palese, Ariel Fernández, Loren Schwiebert, and Domen
 
 
 
+
+
+* **High Accuracy Protein Structural Ensemble Prediction with Generative Flow Models** [2026]  
+Yogesh Verma ⋅ Timothy Truong Jr ⋅ Bongjin Koo ⋅ Tristan Bepler.  
+[NeurIPS 2026(2026)](https://neurips.cc/virtual/2026/loc/sydney/167052)  
+
 * **Langevin Flow Maps: Efficient Molecular Dynamics and Transition Path Sampling** [2026]  
 Sam McCallum, Niklas Rindtorff, Alexander Tong, James Foster.  
 [arXiv:2610.05998 (2026)](https://doi.org/10.48550/arXiv.2610.05998) | [code](https://github.com/sammccallum/lfm)  
