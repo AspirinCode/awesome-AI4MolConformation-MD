@@ -3083,7 +3083,9 @@ Tsai, ST., Kuo, EJ. & Tiwary, P.
 
 
 
-
+* **A general framework for modelling realistic protein evolution in time** [2026]  
+Koehl, A., Prillo, S., Cao, Y. et al.   
+[Nature(2025)](https://doi.org/10.1038/s41586-026-11370-1) | [code](https://github.com/songlab-cal/peint) | [Zenodo](https://zenodo.org/records/23315010)  
 
 * **Generation of protein conformations using a simple inverted transformer** [2026]  
 Luigi Leonardo Palese.   
@@ -3868,6 +3870,13 @@ Grambow, Colin A., Hayley Weir, Nathaniel Diamant, Alex Tseng, Tommaso Biancalan
 
 
 
+
+
+
+
+* **A general framework for modelling realistic protein evolution in time** [2026]  
+Koehl, A., Prillo, S., Cao, Y. et al.   
+[Nature(2025)](https://doi.org/10.1038/s41586-026-11370-1) | [code](https://github.com/songlab-cal/peint) | [Zenodo](https://zenodo.org/records/23315010)  
 
 * **ProtScape: A molecular structure and energy-aware representation for protein conformation generation** [2026]  
 Siddharth Viswanath, Xingzhi Sun, Lucas Lee, Danqi Liao, Hiren Madhu, David R. Johnson, João Felipe Rocha, Egbert Castro, Jackson D. Grady, Michael Perlmutter, Dhananjay Bhaskar, Smita Krishnaswamy.   
