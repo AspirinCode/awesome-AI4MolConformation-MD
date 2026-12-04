@@ -898,6 +898,13 @@ Kevin V. Bigting, Shubhadeep Nag, Yaxin An.
 
 
 
+
+
+
+* **pfmd: A GPU simulation engine for molecular dynamics and particle methods** [2026]  
+Hodaka Mori.  
+[ChemRxiv.(2026)](https://doi.org/10.26434/chemrxiv.15013246/v1)  
+
 * **Scaling charge-aware machine learning molecular dynamics through memory-bounded GPU streaming** [2026]  
 Xiaoyun Yu, Yicheng Chen, Peichen Zhong.  
 [arXiv:2611.37665(2026)](https://doi.org/10.48550/arXiv.2611.37665) | [code](https://github.com/AM3GroupHub/ERStream)  
