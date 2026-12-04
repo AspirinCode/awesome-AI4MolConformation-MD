@@ -1151,7 +1151,9 @@ Wang, Han, Linfeng Zhang, Jiequn Han, and E. Weinan.
 
 
 
-
+* **PENNe: Enabling Quantum-Mechanical Accuracy at Biomolecular Scale** [2026]  
+Sebastian Dick, Peter Skopp, Alexander G. Donchev, Michael Bergdorf, Abhijit Raman, Simon Axelrod, Milena Mathew, Mihail Bogojeski, Mark A. Moraes, David E. Shaw.  
+  [arXiv:2612.04288(2026)](https://doi.org/10.48550/arXiv.2612.04288)  
 
 * **Equivariant Interatomic Potentials without Tensor Products** [2026]  
 Thiago Reschützegger, Sarp Aykent, Gabriel Jacob Perin, Bruno Henrique Nunes, Flaviu Cipcigan, Rodrigo Neumann Barros Ferreira, Mathias Steiner, Fabian L. Thiemann.  
