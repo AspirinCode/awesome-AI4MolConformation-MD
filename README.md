@@ -1156,7 +1156,9 @@ Wang, Han, Linfeng Zhang, Jiequn Han, and E. Weinan.
 
 
 
-
+* **Fine-tuning universal machine-learning interatomic potentials for adsorption isotherms** [2026]  
+Nancy Semwal, Utkarsh Bhardwaj, Manoj Warrier.  
+  [arXiv:2612.05566(2026)](https://doi.org/10.48550/arXiv.2612.05566)  
 
 * **PENNe: Enabling Quantum-Mechanical Accuracy at Biomolecular Scale** [2026]  
 Sebastian Dick, Peter Skopp, Alexander G. Donchev, Michael Bergdorf, Abhijit Raman, Simon Axelrod, Milena Mathew, Mihail Bogojeski, Mark A. Moraes, David E. Shaw.  
