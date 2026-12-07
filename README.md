@@ -3768,6 +3768,13 @@ Xu, Minkai, Wujie Wang, Shitong Luo, Chence Shi, Yoshua Bengio, Rafael Gomez-Bom
 
 
 
+* **BPQ_RNA: A Thermodynamically Informed, Hybrid Quantum-Classical Framework for RNA 2D Structure Prediction Including Chemical Modifications** [2026]  
+Nivedita Dutta, Liwen Shih, Quentin Vicens.  
+[bioRxiv(2026)](https://doi.org/10.64898/2026.11.25.769245) | [Code](https://github.com/duttan710/BPQ_RNA)  
+
+* **Efficient Multipolar Electrostatics Prediction in RNA via Multi-Output Gaussian Process Regression** [2026]  
+Z. Liu, Y. Yuan, R. Zhang, and J. Ma.  
+[Journal of Computational Chemistry(2026)](https://doi.org/10.1002/jcc.70587) | [Zenodo](https://zenodo.org/records/21320834)  
 
 * **Nonadditive Conformational Effects of tRNA Core Modifications** [2026]  
 Teddy E. Amissah, Lev Levintov, Harish Vashisth.  
