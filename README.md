@@ -384,6 +384,10 @@ Wang, L., Brasnett, C., Borges-Araújo, L. et al.
 
 
 
+* **Benchmarking machine learning force fields for geometry optimization of high-energy molecular crystals** [2026]  
+Musiha Mahfuza Mukta, Osman Goni Ridwan, Romain Perriot, Qiang Zhu.  
+[RSC Adv.(2026)](https://doi.org/10.1039/d6ra08562h) | [Code](https://github.com/mmukta/MLIP_Becnhmark/)  
+
 * **Data generation for machine-learned force fields** [2026]  
 Saffron Luxford, Connor Williamson, Shayantan Chaudhuri, Alex M. Ganose, Valerio Giuffrida, Julie Greensmith, Katherine Inzani.  
 [Digital Discovery(2026)](https://doi.org/10.1039/d6dd00059b)  
