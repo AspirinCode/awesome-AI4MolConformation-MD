@@ -2603,7 +2603,9 @@ KYuan, E.CY., Kumar, A., Guan, X. et al.
 
 
 
-
+* **Machine-learned electron densities for self-consistent field calculations in plane-wave Kohn-Sham density functional theory** [2026]  
+Zakaria Elabid, Thomas D. Kühne, Attila Cangi.  
+[arXiv:2611.36958(2026)](https://doi.org/10.48550/arXiv.2611.36958) | [Code](https://github.com/mala-project/mala)  
 
 * **Highly accurate first-principles models of molecular interactions** [2026]  
 Alexander G. Donchev, Elizabeth Decolvenaere, Michael Bergdorf, Xinyi Guo, Rian C. Kormos, Ka-Hei Law, Amrut Nadgir, Andrei Osipov, Andrew G. Taube, John L. Klepeis, Michael P. Eastwood, David E. Shaw.  
