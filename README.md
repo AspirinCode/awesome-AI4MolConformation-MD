@@ -1160,6 +1160,18 @@ Wang, Han, Linfeng Zhang, Jiequn Han, and E. Weinan.
 
 
 
+
+
+
+
+* **SinAE: A Single-Architecture Flow-Matching Autoencoder for Cross-Domain Atomic Systems** [2026]  
+Yuxuan Ren, Fan Yang, Jianhua Yao, Yatao Bian.  
+  [arXiv:2607.12380(2026)](https://doi.org/10.48550/arXiv.2607.12380) | [code](https://github.com/ACEsuit/mace)  
+
+* **Charge and spin inconsistencies limit size extrapolation in machine-learned potentials** [2026]  
+Jianrui Geng, Xiao-Ming Cao.  
+  [arXiv:2612.07113(2026)](https://doi.org/10.48550/arXiv.2612.07113)  
+
 * **Fine-tuning universal machine-learning interatomic potentials for adsorption isotherms** [2026]  
 Nancy Semwal, Utkarsh Bhardwaj, Manoj Warrier.  
   [arXiv:2612.05566(2026)](https://doi.org/10.48550/arXiv.2612.05566)  
@@ -2608,6 +2620,12 @@ KYuan, E.CY., Kumar, A., Guan, X. et al.
 
 
 
+
+
+
+* **Electron Density as an Inductive Bias for Molecular Representation Learning** [2026]  
+Ellis Baker, Shriya Peruri, Timothy Somerset, Hilbert Yuen In Lam, Josef Hanke, Sebastian Pujalte Ojeda, Michaela Brezinova, Shengyu Zhang, Michele Vendruscolo.  
+[arXiv:2612.07781(2026)](https://doi.org/10.48550/arXiv.2612.07781) | [Code](https://github.com/EBaker8505/anne)  
 
 * **Machine-learned electron densities for self-consistent field calculations in plane-wave Kohn-Sham density functional theory** [2026]  
 Zakaria Elabid, Thomas D. Kühne, Attila Cangi.  
