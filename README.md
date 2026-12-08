@@ -2354,7 +2354,9 @@ Pham, T.D., Tanikanti, A. & Keçeli, M.
 
 
 
-
+* **GGPU-accelerated analytic Hartree–Fock gradients** [2026]  
+Elise Palethorpe, Ryan Stocks, Giuseppe M. J. Barca.  
+[ChemRxiv.(2026)](https://doi.org/10.26434/chemrxiv.15011904/v3)  
 
 * **GenerativeQC: A Generative, GPU-Accelerated Quantum Chemistry Program** [2026]  
 Shengrui Xu, Longhan Shen, Wenxi Zhai, Tong Zhu, Jinzhe Zeng.  
