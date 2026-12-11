@@ -667,6 +667,15 @@ Barnett, Simon, and John D. Chodera.
 
 
 
+
+
+* **AI agents write the fastest GPU molecular dynamics engine** [2026]  
+Gianni De Fabritiis, Stefan Doerr.  
+[arXiv:2612.15283(2026)](https://doi.org/10.48550/arXiv.2612.15283) | [code](https://github.com/acellera/acemd-engine)  
+
+
+
+
 ### MD Trajectory Processing-Analysis
 
 
@@ -904,6 +913,11 @@ Kevin V. Bigting, Shubhadeep Nag, Yaxin An.
 
 
 
+
+
+* **AI agents write the fastest GPU molecular dynamics engine** [2026]  
+Gianni De Fabritiis, Stefan Doerr.  
+[arXiv:2612.15283(2026)](https://doi.org/10.48550/arXiv.2612.15283) | [code](https://github.com/acellera/acemd-engine)  
 
 * **pfmd: A GPU simulation engine for molecular dynamics and particle methods** [2026]  
 Hodaka Mori.  
