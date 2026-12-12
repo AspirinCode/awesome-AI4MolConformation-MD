@@ -913,7 +913,9 @@ Kevin V. Bigting, Shubhadeep Nag, Yaxin An.
 
 
 
-
+* **A linear-scaling charge-aware foundation potential for atomistic simulations** [2026]  
+Ko, T.W., Liu, R., Mishra, A.R. et al.  
+[Nat Comput Sci (2026)](https://doi.org/10.1038/s43588-026-01074-x) | [code](https://github.com/materialyzeai/matgl) | [Zenodo](https://doi.org/10.5281/zenodo.22787755)  
 
 * **AI agents write the fastest GPU molecular dynamics engine** [2026]  
 Gianni De Fabritiis, Stefan Doerr.  
@@ -4842,6 +4844,10 @@ Matteo Pavan, Davide Bassani, Mattia Sturlese, Stefano Moro.
 
 
 
+
+* **A linear-scaling charge-aware foundation potential for atomistic simulations** [2026]  
+Ko, T.W., Liu, R., Mishra, A.R. et al.  
+[Nat Comput Sci (2026)](https://doi.org/10.1038/s43588-026-01074-x) | [code](https://github.com/materialyzeai/matgl) | [Zenodo](https://doi.org/10.5281/zenodo.22787755)  
 
 * **SimPoly: Simulation of polymers with machine learning force fields derived from first principles** [2026]  
 Simm, G.N.C., Hélie, J., Schulz, H. et al.  
