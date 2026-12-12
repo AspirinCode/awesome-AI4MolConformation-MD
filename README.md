@@ -1178,7 +1178,9 @@ Wang, Han, Linfeng Zhang, Jiequn Han, and E. Weinan.
 
 
 
-
+* **Decoupling Solute Alignment from Internal Sampling: Relative Solvation Free Energies with Empirical and Machine-Learned Potentials** [2026]  
+Anna Katharina Picha, Stefan Boresch.  
+  [ChemRxiv.(2026)](https://doi.org/10.26434/chemrxiv.15013453/v1) | [code](https://github.com/cbc-univie/anchor-4D/tree/restraints_helper)  
 
 * **SinAE: A Single-Architecture Flow-Matching Autoencoder for Cross-Domain Atomic Systems** [2026]  
 Yuxuan Ren, Fan Yang, Jianhua Yao, Yatao Bian.  
