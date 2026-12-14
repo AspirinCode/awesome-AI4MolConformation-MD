@@ -311,6 +311,11 @@ David S. Cerutti, Rafal Wiewiora, Simon Boothroyd, Woody Sherman.
 
 
 
+
+* **SURFF: A Simple, Universal and Robust Force Field** [2026]  
+ Dr. Bernardo de Souza, Dr. Markus Bursch, Dr. Hagen Neugebauer, et al.  
+[ChemRxiv. (2026)](https://doi.org/10.26434/chemrxiv.15013545/v1) | [code](https://github.com/faccts/surff-examples)  
+
 * **SMartini: automated small molecule parametrization for Martini 3 force field** [2026]  
 Danis Yangaliev, S. Banu Ozkan.  
 [bioRxiv(2026)](https://doi.org/10.64898/2026.09.29.755481) | [code](https://github.com/DanYev/SMartini)  
