@@ -3613,6 +3613,12 @@ Huang, Ying, Huiling Zhang, Zhenli Lin, Yanjie Wei, and Wenhui Xi.
 
 
 
+
+
+* **Search, Edit, and Fold: LLM-Guided MSA Optimization for Protein Conformation Prediction** [2026]  
+Yu Pei, Jiangtao Feng, Hao Wang, Dongyu Xue, Keyue Qiu, Hao Zhou, Wei-Ying Ma.  
+[arXiv:2612.06780(2026)](https://doi.org/10.48550/arXiv.2612.06780)  
+
 * **MDAgent2: Large Language Model for Code Generation and Knowledge Q&A in Molecular Dynamics** [2026]  
 Zhuofan Shi, Hubao A, Yufei Shao, Mengyan Dai, Yadong Yu, Pan Xiang, Dongliang Huang, Hongxu An, Chunxiao Xin, Haiyang Shen, Zhenyu Wang, Yunshan Na, Gang Huang, Xiang Jing.  
 [arXiv:2601.02075 (2026)](https://doi.org/10.48550/arXiv.2601.02075) | [code](https://github.com/FredericVAN/PKU_MDAgent2)  
@@ -3942,7 +3948,9 @@ Grambow, Colin A., Hayley Weir, Nathaniel Diamant, Alex Tseng, Tommaso Biancalan
 
 
 
-
+* **Search, Edit, and Fold: LLM-Guided MSA Optimization for Protein Conformation Prediction** [2026]  
+Yu Pei, Jiangtao Feng, Hao Wang, Dongyu Xue, Keyue Qiu, Hao Zhou, Wei-Ying Ma.  
+[arXiv:2612.06780(2026)](https://doi.org/10.48550/arXiv.2612.06780)  
 
 * **A general framework for modelling realistic protein evolution in time** [2026]  
 Koehl, A., Prillo, S., Cao, Y. et al.   
