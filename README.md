@@ -1176,7 +1176,9 @@ Wang, Han, Linfeng Zhang, Jiequn Han, and E. Weinan.
 
 
 
-
+* **Neutron Spectroscopy Transformed: Deuterated ZIF-8 and Machine-Learned Potentials Catch Nitrogen Threading Its Gates** [2026]  
+Jeff Armstrong, Hamish Cavaye, Pankaj Sharma, Matthew E. Potter.  
+  [arXiv:2611.32739 (2026)](https://doi.org/10.48550/arXiv.2611.32739)  
 
 * **Decoupling Solute Alignment from Internal Sampling: Relative Solvation Free Energies with Empirical and Machine-Learned Potentials** [2026]  
 Anna Katharina Picha, Stefan Boresch.  
