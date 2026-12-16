@@ -3946,7 +3946,9 @@ Grambow, Colin A., Hayley Weir, Nathaniel Diamant, Alex Tseng, Tommaso Biancalan
 
 
 
-
+* **ProtWorld: An Action-Conditioned World Model of Protein Molecular Dynamics** [2026]  
+Jeongchan Kim, Hongeun Kim, Jong Chul Ye.  
+[arXiv:2612.18259(2026)](https://doi.org/10.48550/arXiv.2612.18259)  
 
 * **Search, Edit, and Fold: LLM-Guided MSA Optimization for Protein Conformation Prediction** [2026]  
 Yu Pei, Jiangtao Feng, Hao Wang, Dongyu Xue, Keyue Qiu, Hao Zhou, Wei-Ying Ma.  
