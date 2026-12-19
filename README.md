@@ -2671,7 +2671,9 @@ KYuan, E.CY., Kumar, A., Guan, X. et al.
 
 
 
-
+* **Ensemble of ∆-ML Models for Quantum Chemistry Level of Theory Selection for Interaction Energies** [2026]  
+Austin M. Wallace, Victor L. Lita, Giri P. Krishnan, et al.  
+[ChemRxiv.(2026)](https://doi.org/10.26434/chemrxiv.15011449/v1)  
 
 * **Enhancing non-local interaction modelling for ab initio biomolecular calculations and simulations with ViSNet-PIMA** [2026]  
 ECui, T., Wang, Z., Wang, Z. et al.  
