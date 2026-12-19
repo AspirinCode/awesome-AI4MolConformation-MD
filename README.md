@@ -51,6 +51,11 @@ List of **molecules ( small molecules, RNA, peptide, protein, enzymes, antibody,
 
 
 
+
+* **Good Practices for Molecular Dynamics Simulations in the Era of FAIR Data** [2026]  
+A. Hospital, M. Wieczór, S. Aci-Sèche, et al.  
+[Wiley Interdiscip. Rev. Comput. Mol. Sci.(2026)](https://doi.org/10.1002/wcms.70100)  
+
 * **Simulations of Protein Structure and Dynamics Beyond AlphaFold: From Structure to Function** [2026]  
 B. Singh, G. Alvarez, J. Gaza, E. Rioual, Y. Sugita, and A. Perez.  
 [Wiley Interdiscip. Rev. Comput. Mol. Sci.(2026)](https://doi.org/10.1002/wcms.70091)  
