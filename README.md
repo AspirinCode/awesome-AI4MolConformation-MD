@@ -51,7 +51,9 @@ List of **molecules ( small molecules, RNA, peptide, protein, enzymes, antibody,
 
 
 
-
+* **Simulations of Protein Structure and Dynamics Beyond AlphaFold: From Structure to Function** [2026]  
+B. Singh, G. Alvarez, J. Gaza, E. Rioual, Y. Sugita, and A. Perez.  
+[Wiley Interdiscip. Rev. Comput. Mol. Sci.(2026)](https://doi.org/10.1002/wcms.70091)  
 
 * **Simulations of Protein Structure and Dynamics Beyond AlphaFold: From Structure to Function** [2026]  
 B. Singh, G. Alvarez, J. Gaza, E. Rioual, Y. Sugita, and A. Perez.  
@@ -2160,6 +2162,11 @@ Anstine DM, Zhao Q, Zubatiuk R, Zhang S, Singla V, Nikitin F, et al.
 
 
 
+
+
+* **Environment-Aware Partial Charges for Relative Binding Free Energy Calculations** [2026]  
+Mathias Hilfiker, Ola Engkvist, Alexandre Tkatchenko, Marco Klähn.  
+[arXiv:2612.27101(2026)](https://doi.org/10.48550/arXiv.2612.27101) | [Code](https://github.com/mathilfiker/xp_esp)
 
 * **Predictive RNA-Ligand Binding Free Energy Perturbation through Preparatory Simulations and Polarizable Force Fields** [2026]  
 Gianfranco Martino, Giuseppina La Sala, Anders Hogner, Jacopo Manigrasso, Marco De Vivo.  
